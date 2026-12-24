@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Pierre
 
-💻 **Fullstack Developer** · Web & Mobile · Ruby on Rails · Node.js · Flutter
+💻 **Fullstack Developer** · Web & Mobile · 
 
 I'm a developer with 7 years of experience building and maintaining professional applications.
 
